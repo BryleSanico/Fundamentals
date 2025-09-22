@@ -1,5 +1,5 @@
+import { Link } from "expo-router";
 import { Text, View } from "react-native";
-
 export default function Index() {
   return (
     <View
@@ -9,7 +9,10 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
+      <Text>Home Page</Text>
+      <Link href="/about">About</Link>
+      <Link href="/profile">Profile</Link>
+      <Link href="/product">Product</Link>
     </View>
   );
 }
